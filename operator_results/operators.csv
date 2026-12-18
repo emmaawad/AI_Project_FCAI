@@ -1,0 +1,173 @@
+group,factor,algorithm,level,instance,avg_makespan,best_makespan,stdev,valid_runs
+selection,Parent selection,Genetic Algorithm,tournament,INS001,46.0,46,0.0,6
+selection,Parent selection,Genetic Algorithm,tournament,INS016,44.0,44,0.0,6
+selection,Parent selection,Genetic Algorithm,tournament,INS038,75.0,71,2.756809750418044,6
+selection,Parent selection,Genetic Algorithm,tournament,INS032,88.33333333333333,88,0.816496580927726,6
+selection,Parent selection,Genetic Algorithm,roulette,INS001,46.0,46,0.0,6
+selection,Parent selection,Genetic Algorithm,roulette,INS016,44.0,44,0.0,6
+selection,Parent selection,Genetic Algorithm,roulette,INS038,74.33333333333333,72,2.160246899469287,6
+selection,Parent selection,Genetic Algorithm,roulette,INS032,88.0,88,0.0,6
+selection,Parent selection,Genetic Algorithm,rank,INS001,46.0,46,0.0,6
+selection,Parent selection,Genetic Algorithm,rank,INS016,46.0,44,2.449489742783178,6
+selection,Parent selection,Genetic Algorithm,rank,INS038,76.33333333333333,72,4.412104562073146,6
+selection,Parent selection,Genetic Algorithm,rank,INS032,89.5,88,2.5099800796022267,6
+tournament_size,Tournament size,Genetic Algorithm,2,INS001,46.0,46,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,2,INS016,44.0,44,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,2,INS038,75.0,71,2.756809750418044,6
+tournament_size,Tournament size,Genetic Algorithm,2,INS032,88.33333333333333,88,0.816496580927726,6
+tournament_size,Tournament size,Genetic Algorithm,3,INS001,46.0,46,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,3,INS016,44.333333333333336,44,0.5163977794943223,6
+tournament_size,Tournament size,Genetic Algorithm,3,INS038,74.0,72,2.0,6
+tournament_size,Tournament size,Genetic Algorithm,3,INS032,88.0,88,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,5,INS001,46.0,46,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,5,INS016,44.66666666666666,44,1.2110601416389966,6
+tournament_size,Tournament size,Genetic Algorithm,5,INS038,75.0,71,2.5298221281347035,6
+tournament_size,Tournament size,Genetic Algorithm,5,INS032,88.0,88,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,7,INS001,46.0,46,0.0,6
+tournament_size,Tournament size,Genetic Algorithm,7,INS016,44.66666666666666,44,1.632993161855452,6
+tournament_size,Tournament size,Genetic Algorithm,7,INS038,72.0,70,1.095445115010332,6
+tournament_size,Tournament size,Genetic Algorithm,7,INS032,88.16666666666667,88,0.408248290463863,6
+crossover,Crossover,Genetic Algorithm,OX,INS001,46.0,46,0.0,6
+crossover,Crossover,Genetic Algorithm,OX,INS016,44.0,44,0.0,6
+crossover,Crossover,Genetic Algorithm,OX,INS038,75.0,71,2.756809750418044,6
+crossover,Crossover,Genetic Algorithm,OX,INS032,88.33333333333333,88,0.816496580927726,6
+crossover,Crossover,Genetic Algorithm,none (rate 0),INS001,46.0,46,0.0,6
+crossover,Crossover,Genetic Algorithm,none (rate 0),INS016,44.16666666666666,44,0.408248290463863,6
+crossover,Crossover,Genetic Algorithm,none (rate 0),INS038,71.83333333333333,70,1.1690451944500122,6
+crossover,Crossover,Genetic Algorithm,none (rate 0),INS032,88.0,88,0.0,6
+mutation,Mutation,Genetic Algorithm,both,INS001,46.0,46,0.0,6
+mutation,Mutation,Genetic Algorithm,both,INS016,44.5,44,1.224744871391589,6
+mutation,Mutation,Genetic Algorithm,both,INS038,75.83333333333333,71,2.401388487243717,6
+mutation,Mutation,Genetic Algorithm,both,INS032,88.33333333333333,88,0.816496580927726,6
+mutation,Mutation,Genetic Algorithm,swap,INS001,51.16666666666666,46,3.0605010483034745,6
+mutation,Mutation,Genetic Algorithm,swap,INS016,50.0,46,2.5298221281347035,6
+mutation,Mutation,Genetic Algorithm,swap,INS038,82.33333333333333,79,2.503331114069145,6
+mutation,Mutation,Genetic Algorithm,swap,INS032,95.0,90,3.22490309931942,6
+mutation,Mutation,Genetic Algorithm,machine,INS001,46.5,46,1.224744871391589,6
+mutation,Mutation,Genetic Algorithm,machine,INS016,44.66666666666666,44,1.632993161855452,6
+mutation,Mutation,Genetic Algorithm,machine,INS038,73.5,71,2.588435821108957,6
+mutation,Mutation,Genetic Algorithm,machine,INS032,88.0,88,0.0,6
+mutation,Mutation,Genetic Algorithm,inversion,INS001,50.16666666666666,46,2.6394443859772205,6
+mutation,Mutation,Genetic Algorithm,inversion,INS016,48.333333333333336,46,1.3662601021279464,6
+mutation,Mutation,Genetic Algorithm,inversion,INS038,81.83333333333333,76,3.430257521916783,6
+mutation,Mutation,Genetic Algorithm,inversion,INS032,94.66666666666669,88,4.457203906785808,6
+mutation,Mutation,Genetic Algorithm,none (rate 0),INS001,51.16666666666666,49,1.7224014243685084,6
+mutation,Mutation,Genetic Algorithm,none (rate 0),INS016,48.66666666666666,44,2.7325202042558927,6
+mutation,Mutation,Genetic Algorithm,none (rate 0),INS038,82.5,81,1.6431676725154984,6
+mutation,Mutation,Genetic Algorithm,none (rate 0),INS032,94.5,91,3.2710854467592254,6
+elitism,Elite size,Genetic Algorithm,0,INS001,46.0,46,0.0,6
+elitism,Elite size,Genetic Algorithm,0,INS016,44.0,44,0.0,6
+elitism,Elite size,Genetic Algorithm,0,INS038,72.66666666666667,69,2.422120283277993,6
+elitism,Elite size,Genetic Algorithm,0,INS032,88.0,88,0.0,6
+elitism,Elite size,Genetic Algorithm,1,INS001,46.0,46,0.0,6
+elitism,Elite size,Genetic Algorithm,1,INS016,44.333333333333336,44,0.816496580927726,6
+elitism,Elite size,Genetic Algorithm,1,INS038,72.33333333333333,68,3.32665998663324,6
+elitism,Elite size,Genetic Algorithm,1,INS032,88.33333333333333,88,0.816496580927726,6
+elitism,Elite size,Genetic Algorithm,2,INS001,46.0,46,0.0,6
+elitism,Elite size,Genetic Algorithm,2,INS016,44.0,44,0.0,6
+elitism,Elite size,Genetic Algorithm,2,INS038,75.5,71,2.345207879911715,6
+elitism,Elite size,Genetic Algorithm,2,INS032,88.33333333333333,88,0.816496580927726,6
+elitism,Elite size,Genetic Algorithm,5,INS001,46.16666666666666,46,0.408248290463863,6
+elitism,Elite size,Genetic Algorithm,5,INS016,45.0,44,1.5491933384829668,6
+elitism,Elite size,Genetic Algorithm,5,INS038,72.66666666666667,68,3.444802848737017,6
+elitism,Elite size,Genetic Algorithm,5,INS032,89.66666666666667,88,2.6583202716502514,6
+elitism,Elite size,Genetic Algorithm,10,INS001,46.0,46,0.0,6
+elitism,Elite size,Genetic Algorithm,10,INS016,45.5,44,1.9748417658131496,6
+elitism,Elite size,Genetic Algorithm,10,INS038,75.16666666666667,73,1.602081978759722,6
+elitism,Elite size,Genetic Algorithm,10,INS032,88.0,88,0.0,6
+population,Population size (GA),Genetic Algorithm,10,INS001,46.5,46,1.224744871391589,6
+population,Population size (GA),Genetic Algorithm,10,INS016,46.16666666666666,44,3.2506409624359724,6
+population,Population size (GA),Genetic Algorithm,10,INS038,76.83333333333333,74,2.3166067138525404,6
+population,Population size (GA),Genetic Algorithm,10,INS032,89.0,88,2.449489742783178,6
+population,Population size (GA),Genetic Algorithm,30,INS001,46.0,46,0.0,6
+population,Population size (GA),Genetic Algorithm,30,INS016,44.0,44,0.0,6
+population,Population size (GA),Genetic Algorithm,30,INS038,75.0,71,2.756809750418044,6
+population,Population size (GA),Genetic Algorithm,30,INS032,88.33333333333333,88,0.816496580927726,6
+population,Population size (GA),Genetic Algorithm,50,INS001,46.0,46,0.0,6
+population,Population size (GA),Genetic Algorithm,50,INS016,44.0,44,0.0,6
+population,Population size (GA),Genetic Algorithm,50,INS038,73.16666666666667,72,1.834847859269718,6
+population,Population size (GA),Genetic Algorithm,50,INS032,88.0,88,0.0,6
+population,Population size (GA),Genetic Algorithm,100,INS001,46.0,46,0.0,6
+population,Population size (GA),Genetic Algorithm,100,INS016,44.333333333333336,44,0.5163977794943223,6
+population,Population size (GA),Genetic Algorithm,100,INS038,72.83333333333333,70,2.136976056643281,6
+population,Population size (GA),Genetic Algorithm,100,INS032,88.66666666666667,88,1.632993161855452,6
+population_ma,Population size (MA),Memetic Algorithm,10,INS001,46.0,46,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,10,INS016,44.0,44,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,10,INS038,70.16666666666667,68,1.1690451944500122,6
+population_ma,Population size (MA),Memetic Algorithm,10,INS032,88.0,88,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,30,INS001,46.0,46,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,30,INS016,44.0,44,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,30,INS038,69.66666666666667,68,1.3662601021279464,6
+population_ma,Population size (MA),Memetic Algorithm,30,INS032,88.0,88,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,50,INS001,46.0,46,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,50,INS016,44.0,44,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,50,INS038,69.83333333333333,68,1.4719601443879744,6
+population_ma,Population size (MA),Memetic Algorithm,50,INS032,88.0,88,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,100,INS001,46.0,46,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,100,INS016,44.0,44,0.0,6
+population_ma,Population size (MA),Memetic Algorithm,100,INS038,69.5,68,0.8366600265340756,6
+population_ma,Population size (MA),Memetic Algorithm,100,INS032,88.0,88,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.0,INS001,46.0,46,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.0,INS016,44.833333333333336,44,1.602081978759722,6
+local_search,Local-search rate,Memetic Algorithm,0.0,INS038,72.83333333333333,70,2.48327740429189,6
+local_search,Local-search rate,Memetic Algorithm,0.0,INS032,88.0,88,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.1,INS001,46.0,46,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.1,INS016,44.0,44,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.1,INS038,69.5,69,0.5477225575051661,6
+local_search,Local-search rate,Memetic Algorithm,0.1,INS032,88.0,88,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.3,INS001,46.0,46,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.3,INS016,44.0,44,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.3,INS038,69.66666666666667,68,1.3662601021279464,6
+local_search,Local-search rate,Memetic Algorithm,0.3,INS032,88.0,88,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.6,INS001,46.0,46,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.6,INS016,44.0,44,0.0,6
+local_search,Local-search rate,Memetic Algorithm,0.6,INS038,70.16666666666667,69,0.752772652709081,6
+local_search,Local-search rate,Memetic Algorithm,0.6,INS032,88.0,88,0.0,6
+local_search,Local-search rate,Memetic Algorithm,1.0,INS001,46.0,46,0.0,6
+local_search,Local-search rate,Memetic Algorithm,1.0,INS016,44.0,44,0.0,6
+local_search,Local-search rate,Memetic Algorithm,1.0,INS038,70.0,68,1.2649110640673518,6
+local_search,Local-search rate,Memetic Algorithm,1.0,INS032,88.0,88,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,1,INS001,46.0,46,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,1,INS016,44.0,44,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,1,INS038,71.0,69,1.095445115010332,6
+ls_iterations,Local-search iterations,Memetic Algorithm,1,INS032,88.0,88,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,5,INS001,46.0,46,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,5,INS016,44.0,44,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,5,INS038,70.0,69,0.8944271909999159,6
+ls_iterations,Local-search iterations,Memetic Algorithm,5,INS032,88.0,88,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,10,INS001,46.0,46,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,10,INS016,44.0,44,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,10,INS038,69.66666666666667,68,1.3662601021279464,6
+ls_iterations,Local-search iterations,Memetic Algorithm,10,INS032,88.0,88,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,20,INS001,46.0,46,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,20,INS016,44.0,44,0.0,6
+ls_iterations,Local-search iterations,Memetic Algorithm,20,INS038,69.66666666666667,68,1.3662601021279464,6
+ls_iterations,Local-search iterations,Memetic Algorithm,20,INS032,88.0,88,0.0,6
+crossover_type,Crossover type,Genetic Algorithm,OX,INS001,46.0,46,0.0,6
+crossover_type,Crossover type,Genetic Algorithm,OX,INS016,44.0,44,0.0,6
+crossover_type,Crossover type,Genetic Algorithm,OX,INS038,75.0,71,2.756809750418044,6
+crossover_type,Crossover type,Genetic Algorithm,OX,INS032,88.33333333333333,88,0.816496580927726,6
+crossover_type,Crossover type,Genetic Algorithm,one-point order,INS001,46.166666666666664,46,0.408248290463863,6
+crossover_type,Crossover type,Genetic Algorithm,one-point order,INS016,44.833333333333336,44,1.602081978759722,6
+crossover_type,Crossover type,Genetic Algorithm,one-point order,INS038,74.0,70,2.898275349237888,6
+crossover_type,Crossover type,Genetic Algorithm,one-point order,INS032,88.0,88,0.0,6
+crossover_type,Crossover type,Genetic Algorithm,none (rate 0),INS001,46.0,46,0.0,6
+crossover_type,Crossover type,Genetic Algorithm,none (rate 0),INS016,44.0,44,0.0,6
+crossover_type,Crossover type,Genetic Algorithm,none (rate 0),INS038,71.83333333333333,70,1.1690451944500122,6
+crossover_type,Crossover type,Genetic Algorithm,none (rate 0),INS032,88.0,88,0.0,6
+survivor,Survivor selection (GA),Genetic Algorithm,generational + elite 2,INS001,46.0,46,0.0,6
+survivor,Survivor selection (GA),Genetic Algorithm,generational + elite 2,INS016,44.0,44,0.0,6
+survivor,Survivor selection (GA),Genetic Algorithm,generational + elite 2,INS038,75.0,71,2.756809750418044,6
+survivor,Survivor selection (GA),Genetic Algorithm,generational + elite 2,INS032,88.33333333333333,88,0.816496580927726,6
+survivor,Survivor selection (GA),Genetic Algorithm,replace first worse,INS001,47.0,46,2.449489742783178,6
+survivor,Survivor selection (GA),Genetic Algorithm,replace first worse,INS016,46.166666666666664,44,2.562550812504343,6
+survivor,Survivor selection (GA),Genetic Algorithm,replace first worse,INS038,75.0,72,2.280350850198276,6
+survivor,Survivor selection (GA),Genetic Algorithm,replace first worse,INS032,88.0,88,0.0,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,generational + elite 2,INS001,46.0,46,0.0,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,generational + elite 2,INS016,44.0,44,0.0,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,generational + elite 2,INS038,69.66666666666667,68,1.3662601021279464,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,generational + elite 2,INS032,88.0,88,0.0,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,replace first worse,INS001,46.0,46,0.0,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,replace first worse,INS016,44.0,44,0.0,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,replace first worse,INS038,69.5,68,1.378404875209022,6
+survivor_ma,Survivor selection (MA),Memetic Algorithm,replace first worse,INS032,88.0,88,0.0,6

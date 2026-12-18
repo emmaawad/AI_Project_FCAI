@@ -1,0 +1,44 @@
+level,rel,rel_std,avg_makespan,group,factor,algorithm
+tournament,1.0031891221633373,0.004246645261847856,63.33333333333333,selection,Parent selection,Genetic Algorithm
+roulette,1.0,0.0,63.08333333333333,selection,Parent selection,Genetic Algorithm
+rank,1.022351457399103,0.0189932996778337,64.45833333333333,selection,Parent selection,Genetic Algorithm
+2,1.0113636363636362,0.020280780813395276,63.33333333333333,tournament_size,Tournament size,Genetic Algorithm
+3,1.0088383838383839,0.013121597027036849,63.083333333333336,tournament_size,Tournament size,Genetic Algorithm
+5,1.0142045454545454,0.01965199800034526,63.416666666666664,tournament_size,Tournament size,Genetic Algorithm
+7,1.0042613636363635,0.007314791809505245,62.70833333333333,tournament_size,Tournament size,Genetic Algorithm
+OX,1.0119678513675034,0.02148478131940169,63.33333333333333,crossover,Crossover,Genetic Algorithm
+none (rate 0),1.0009469696969697,0.0018939393939393367,62.5,crossover,Crossover,Genetic Algorithm
+OX,1.0119678513675034,0.02148478131940169,63.33333333333333,crossover_type,Crossover type,Genetic Algorithm
+one-point order,1.0131812488345577,0.013983538074274162,63.25,crossover_type,Crossover type,Genetic Algorithm
+none (rate 0),1.0,0.0,62.45833333333333,crossover_type,Crossover type,Genetic Algorithm
+generational + elite 2,1.0009469696969697,0.0018939393939393183,63.33333333333333,survivor,Survivor selection (GA),Genetic Algorithm
+replace first worse,1.0177453886693018,0.023365293786818744,64.04166666666666,survivor,Survivor selection (GA),Genetic Algorithm
+generational + elite 2,1.000599520383693,0.0011990407673860652,61.91666666666667,survivor_ma,Survivor selection (MA),Memetic Algorithm
+replace first worse,1.0,0.0,61.875,survivor_ma,Survivor selection (MA),Memetic Algorithm
+both,1.0088834776334776,0.015345942545981836,63.666666666666664,mutation,Mutation,Genetic Algorithm
+swap,1.1089103016597084,0.020137902817051447,69.625,mutation,Mutation,Genetic Algorithm
+machine,1.0036537208923628,0.00512432604141751,63.166666666666664,mutation,Mutation,Genetic Algorithm
+inversion,1.0914645732017845,0.015875005465796333,68.75,mutation,Mutation,Genetic Algorithm
+none (rate 0),1.1005661038341703,0.021432664646083323,69.20833333333333,mutation,Mutation,Genetic Algorithm
+0,1.0011520737327189,0.0023041474654378275,62.66666666666667,elitism,Elite size,Genetic Algorithm
+1,1.0028409090909092,0.0036266178324103364,62.75,elitism,Elite size,Genetic Algorithm
+2,1.0118916701577991,0.021332949788067327,63.45833333333333,elitism,Elite size,Genetic Algorithm
+5,1.0124745375008348,0.009783269756175423,63.375,elitism,Elite size,Genetic Algorithm
+10,1.0183153540008378,0.02125017588725878,63.66666666666667,elitism,Elite size,Genetic Algorithm
+10,1.0315988835725678,0.02376506258189381,64.625,population,Population size (GA),Genetic Algorithm
+30,1.0083840406351847,0.014354324115780604,63.33333333333333,population,Population size (GA),Genetic Algorithm
+50,1.0011441647597255,0.002288329519450923,62.79166666666667,population,Population size (GA),Genetic Algorithm
+100,1.003787878787879,0.004373865675678937,62.95833333333333,population,Population size (GA),Genetic Algorithm
+10,1.0023980815347722,0.00479616306954444,62.04166666666667,population_ma,Population size (MA),Memetic Algorithm
+30,1.000599520383693,0.0011990407673860652,61.91666666666667,population_ma,Population size (MA),Memetic Algorithm
+50,1.001199040767386,0.0023980815347721856,61.95833333333333,population_ma,Population size (MA),Memetic Algorithm
+100,1.0,0.0,61.875,population_ma,Population size (MA),Memetic Algorithm
+0.0,1.0167252561587095,0.022657462990222334,62.916666666666664,local_search,Local-search rate,Memetic Algorithm
+0.1,1.0,0.0,61.875,local_search,Local-search rate,Memetic Algorithm
+0.3,1.000599520383693,0.0011990407673860652,61.91666666666667,local_search,Local-search rate,Memetic Algorithm
+0.6,1.0023980815347722,0.00479616306954444,62.04166666666667,local_search,Local-search rate,Memetic Algorithm
+1.0,1.0017985611510791,0.003597122302158251,62.0,local_search,Local-search rate,Memetic Algorithm
+1,1.0047846889952152,0.009569377990430554,62.25,ls_iterations,Local-search iterations,Memetic Algorithm
+5,1.0011961722488039,0.0023923444976076003,62.0,ls_iterations,Local-search iterations,Memetic Algorithm
+10,1.0,0.0,61.91666666666667,ls_iterations,Local-search iterations,Memetic Algorithm
+20,1.0,0.0,61.91666666666667,ls_iterations,Local-search iterations,Memetic Algorithm
