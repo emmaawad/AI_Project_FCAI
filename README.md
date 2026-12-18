@@ -44,12 +44,6 @@ the hard instances it stops at its limit and the Memetic Algorithm finds clearly
 schedules. Details and plots are in `experiment_results*/`, `operator_results/`,
 `sensitivity_results/` and `ablation_results/`.
 
-### Example Gantt charts (instance INS039)
-
-| Backtracking | Genetic | Memetic |
-|---|---|---|
-| ![Backtracking](gantt_results/gantt_INS039_Backtracking.png) | ![Genetic](gantt_results/gantt_INS039_Genetic.png) | ![Memetic](gantt_results/gantt_INS039_Memetic.png) |
-
 ## Team
 
 | Member | Contribution |
