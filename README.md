@@ -12,7 +12,6 @@ algorithms under equal conditions:
 - **Genetic Algorithm (GA)**: order-based chromosome with a schedule decoder
 - **Memetic Algorithm (MA)**: GA combined with hill-climbing local search
 
-The full report is in [`docs/Job_Scheduling_Problem_Solver_Project_Report.docx`](docs/Job_Scheduling_Problem_Solver_Project_Report.docx).
 
 ## Features
 
