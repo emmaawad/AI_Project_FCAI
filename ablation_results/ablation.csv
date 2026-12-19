@@ -1,0 +1,26 @@
+instance,operations,variant,nodes,time_s,makespan,finished
+INS010,12,all improvements,1762,0.005,59,True
+INS010,12,no lower bound,170018,0.413,59,True
+INS010,12,no symmetry breaking,1765,0.008,59,True
+INS010,12,no state dedup,5250,0.023,59,True
+INS010,12,none (plain B&B),1000000,1.916,59,False
+INS033,10,all improvements,46,0.0,104,True
+INS033,10,no lower bound,90716,0.164,104,True
+INS033,10,no symmetry breaking,49,0.0,104,True
+INS033,10,no state dedup,46,0.0,104,True
+INS033,10,none (plain B&B),1000000,1.631,104,False
+INS039,12,all improvements,48,0.0,108,True
+INS039,12,no lower bound,617508,1.085,108,True
+INS039,12,no symmetry breaking,58,0.0,108,True
+INS039,12,no state dedup,48,0.0,108,True
+INS039,12,none (plain B&B),1000000,1.549,108,False
+INS040,15,all improvements,88,0.001,76,True
+INS040,15,no lower bound,1000000,1.879,76,False
+INS040,15,no symmetry breaking,94,0.0,76,True
+INS040,15,no state dedup,88,0.0,76,True
+INS040,15,none (plain B&B),1000000,1.733,76,False
+INS048,16,all improvements,106,0.001,129,True
+INS048,16,no lower bound,1000000,2.034,129,False
+INS048,16,no symmetry breaking,115,0.001,129,True
+INS048,16,no state dedup,106,0.001,129,True
+INS048,16,none (plain B&B),1000000,1.667,129,False
